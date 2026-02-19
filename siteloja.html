@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanessa Natach Pratas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CUPOM NO TOPO -->
+  <div class="topo-cupom">
+    🎁 Ganhe 10% OFF na primeira compra!
+    Use o cupom: <strong>PRIMEIRA10</strong>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+
+    <div class="logo">
+      <svg width="260" height="80" viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Texto principal prata -->
+        <text x="50%" y="90" text-anchor="middle"
+              font-family="Georgia, serif"
+              font-size="40"
+              fill="url(#silverGradient)">
+          Vanessa Natach
+        </text>
+
+        <!-- Texto secundário verde -->
+        <text x="50%" y="140" text-anchor="middle"
+              font-family="Arial, sans-serif"
+              font-size="24"
+              fill="#03815b"
+              letter-spacing="3">
+          PRATAS
+        </text>
+
+        <!-- Linha elegante -->
+        <line x1="150" y1="155" x2="350" y2="155"
+              stroke="#03815b"
+              stroke-width="2"/>
+
+        <!-- Gradiente prata -->
+        <defs>
+          <linearGradient id="silverGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#cccccc"/>
+            <stop offset="50%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#999999"/>
+          </linearGradient>
+        </defs>
+
+      </svg>
+    </div>
+
+    <nav>
+      <a href="#home">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="carrinho">Carrinho</button>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+
+    <!-- PRODUTO -->
+    <section class="produto" id="produtos">
+      <div class="texto">
+        <h2>Prata com pedra verde</h2>
+        <button>Comprar</button>
+      </div>
+
+      <div class="imagem">
+        <img src="colar-prata-925-chocker-coracao-lua-estrela-03020625-02-20251008150735-1759949571.8961.webp" alt="Anel de prata com pedra verde">
+        <p class="preco">R$ 190,90</p>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+     <section class="produtos" id="produtos">
+  <h2 class="titulo-secao">Nossos Produtos</h2>
+
+  <div class="grid-produtos">
+
+    <div class="card">
+      <img src="design-sem-nome--29--0rhhs8smin.webp" alt="Anel de prata">
+      <h3>Anel Prata 925</h3>
+      <p class="preco">R$ 190,90</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="prata.png" alt="Colar de prata">
+      <h3>Colar Pedra Verde</h3>
+      <p class="preco">R$ 249,90</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="prata.png" alt="Pulseira de prata">
+      <h3>Pulseira Elegance</h3>
+      <p class="preco">R$ 159,90</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="prata.png" alt="Brinco de prata">
+      <h3>Brinco Lux Silver</h3>
+      <p class="preco">R$ 129,90</p>
+      <button>Comprar</button>
+    </div>
+
+  </div>
+</section>
+    <section class="sobre" id="sobre">
+      <h2>Sobre Nós</h2>
+      <p>
+        Somos uma loja especializada em joias de prata 925,
+        oferecendo elegância, qualidade e sofisticação em cada detalhe.
+      </p>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+      <h2>Contato</h2>
+      <p>Telefone: (11) 1234-5678</p>
+      <p>Email: felipe@felipe.com</p>
+
+      <form class="form-contato">
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
